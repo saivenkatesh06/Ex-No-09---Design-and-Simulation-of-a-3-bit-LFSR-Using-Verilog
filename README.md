@@ -133,8 +133,8 @@ endmodule
 ## Simulation Results
 
 ### Simulation Waveforms
-//Attach simulation waveform here
 
+<img width="1600" height="999" alt="WhatsApp Image 2026-12-02 at 11 14 45 AM" src="https://github.com/user-attachments/assets/9ea9fe4a-d649-4896-b7e4-4b86691c07b4" />
 
 
 ## Results
